@@ -1,0 +1,6 @@
+# ninja log v6
+50	980	7600596843717495	build.ninja	358d1915395bcc57
+11	2619	7596184005184175	CMakeFiles/RubicksCubeSolver.dir/main.cpp.obj	511a1f1cd5bf18a3
+14	3958	7596171212668276	CMakeFiles/RubicksCubeSolver.dir/RubiksCube3dArray.cpp.obj	6edf390e1b73720a
+18	2656	7596184005253944	CMakeFiles/RubicksCubeSolver.dir/RubiksCube.cpp.obj	134779d803b06c8
+2656	2805	7596184031635248	RubicksCubeSolver.exe	7f619b1a6ec7159c
